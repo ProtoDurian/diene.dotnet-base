@@ -14,11 +14,11 @@
         "worktrunkpkgs": "worktrunkpkgs"
       },
       "locked": {
-        "lastModified": 1795242343,
-        "narHash": "sha256-leQ8/SBIaPl7O/bWSytI6fe3qgseZ3O/5Kx2Tu7zNdM=",
+        "lastModified": 1797981585,
+        "narHash": "sha256-rk7qX7BPITp3r16K/4q8isJnIhiEVH8xmXC6J5Tu2yE=",
         "owner": "AtomiCloud",
         "repo": "nix-registry",
-        "rev": "fd65cf8fa7ca8d1b868a8ff7e7e998891fe198e2",
+        "rev": "9bd81910f0544014e9b432e3e2d5b7618a9f5cb9",
         "type": "github"
       },
       "original": {
